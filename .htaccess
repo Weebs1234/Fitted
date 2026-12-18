@@ -13,3 +13,6 @@ RewriteRule ^download/windows/?$ https://apps.microsoft.com/detail/9N3J1XHVJQ75 
 RewriteRule ^download/mac-apple-silicon/?$ https://github.com/Weebs1234/Fitted/releases/latest/download/Fitted-mac-apple-silicon.dmg [R=302,L]
 RewriteRule ^download/mac-intel/?$ https://github.com/Weebs1234/Fitted/releases/latest/download/Fitted-mac-intel.dmg [R=302,L]
 RewriteRule ^download/android/?$ https://github.com/Weebs1234/Fitted/releases/latest/download/Fitted-android.apk [R=302,L]
+
+# Branded not-found page
+ErrorDocument 404 /404.html

@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://getfitted.nl/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://getfitted.nl/first-cv.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://getfitted.nl/eerste-cv.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://getfitted.nl/guide.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://getfitted.nl/changelog.html</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getfitted.nl/first-cv.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/first-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/eerste-cv.html"/></url>
+  <url><loc>https://getfitted.nl/eerste-cv.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/first-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/eerste-cv.html"/></url>
+  <url><loc>https://getfitted.nl/guide.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getfitted.nl/changelog.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getfitted.nl/blog/index.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://getfitted.nl/privacy.html</loc></url>
-  <url><loc>https://getfitted.nl/terms.html</loc></url>
-  <url><loc>https://getfitted.nl/refund.html</loc></url>
-  <url><loc>https://getfitted.nl/blog/linkedin-profile-and-cv.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/linkedin-profiel-en-cv.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/tell-me-about-yourself.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/vertel-iets-over-jezelf.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/explain-a-gap-in-your-cv.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/gat-in-je-cv-uitleggen.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/does-an-ats-reject-your-cv.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/wordt-je-cv-afgewezen-door-een-ats.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/write-your-first-cv.html</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/je-eerste-cv-schrijven.html</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/write-a-cover-letter.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/tailor-your-cv-to-a-job-ad.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/sollicitatiegesprek-voorbereiden.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/prepare-for-a-job-interview.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/online-cv-tool-or-app.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/online-cv-tool-of-app.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/navragen-na-sollicitatie.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/motivatiebrief-schrijven.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/follow-up-after-applying.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/fitted-cv-in-the-microsoft-store.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/fitted-cv-in-de-microsoft-store.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://getfitted.nl/blog/cv-aanpassen-per-vacature.html</loc><lastmod>2026-11-05</lastmod></url>
+  <url><loc>https://getfitted.nl/privacy.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getfitted.nl/terms.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getfitted.nl/refund.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getfitted.nl/blog/linkedin-profile-and-cv.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/linkedin-profile-and-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/linkedin-profiel-en-cv.html"/></url>
+  <url><loc>https://getfitted.nl/blog/linkedin-profiel-en-cv.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/linkedin-profile-and-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/linkedin-profiel-en-cv.html"/></url>
+  <url><loc>https://getfitted.nl/blog/tell-me-about-yourself.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/tell-me-about-yourself.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/vertel-iets-over-jezelf.html"/></url>
+  <url><loc>https://getfitted.nl/blog/vertel-iets-over-jezelf.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/tell-me-about-yourself.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/vertel-iets-over-jezelf.html"/></url>
+  <url><loc>https://getfitted.nl/blog/explain-a-gap-in-your-cv.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/explain-a-gap-in-your-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/gat-in-je-cv-uitleggen.html"/></url>
+  <url><loc>https://getfitted.nl/blog/gat-in-je-cv-uitleggen.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/explain-a-gap-in-your-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/gat-in-je-cv-uitleggen.html"/></url>
+  <url><loc>https://getfitted.nl/blog/does-an-ats-reject-your-cv.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/does-an-ats-reject-your-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/wordt-je-cv-afgewezen-door-een-ats.html"/></url>
+  <url><loc>https://getfitted.nl/blog/wordt-je-cv-afgewezen-door-een-ats.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/does-an-ats-reject-your-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/wordt-je-cv-afgewezen-door-een-ats.html"/></url>
+  <url><loc>https://getfitted.nl/blog/write-your-first-cv.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/write-your-first-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/je-eerste-cv-schrijven.html"/></url>
+  <url><loc>https://getfitted.nl/blog/je-eerste-cv-schrijven.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/write-your-first-cv.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/je-eerste-cv-schrijven.html"/></url>
+  <url><loc>https://getfitted.nl/blog/write-a-cover-letter.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/write-a-cover-letter.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/motivatiebrief-schrijven.html"/></url>
+  <url><loc>https://getfitted.nl/blog/tailor-your-cv-to-a-job-ad.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/tailor-your-cv-to-a-job-ad.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/cv-aanpassen-per-vacature.html"/></url>
+  <url><loc>https://getfitted.nl/blog/sollicitatiegesprek-voorbereiden.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/prepare-for-a-job-interview.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/sollicitatiegesprek-voorbereiden.html"/></url>
+  <url><loc>https://getfitted.nl/blog/prepare-for-a-job-interview.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/prepare-for-a-job-interview.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/sollicitatiegesprek-voorbereiden.html"/></url>
+  <url><loc>https://getfitted.nl/blog/online-cv-tool-or-app.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/online-cv-tool-or-app.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/online-cv-tool-of-app.html"/></url>
+  <url><loc>https://getfitted.nl/blog/online-cv-tool-of-app.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/online-cv-tool-or-app.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/online-cv-tool-of-app.html"/></url>
+  <url><loc>https://getfitted.nl/blog/navragen-na-sollicitatie.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/follow-up-after-applying.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/navragen-na-sollicitatie.html"/></url>
+  <url><loc>https://getfitted.nl/blog/motivatiebrief-schrijven.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/write-a-cover-letter.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/motivatiebrief-schrijven.html"/></url>
+  <url><loc>https://getfitted.nl/blog/follow-up-after-applying.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/follow-up-after-applying.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/navragen-na-sollicitatie.html"/></url>
+  <url><loc>https://getfitted.nl/blog/fitted-cv-in-the-microsoft-store.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/fitted-cv-in-the-microsoft-store.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/fitted-cv-in-de-microsoft-store.html"/></url>
+  <url><loc>https://getfitted.nl/blog/fitted-cv-in-de-microsoft-store.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/fitted-cv-in-the-microsoft-store.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/fitted-cv-in-de-microsoft-store.html"/></url>
+  <url><loc>https://getfitted.nl/blog/cv-aanpassen-per-vacature.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://getfitted.nl/blog/tailor-your-cv-to-a-job-ad.html"/><xhtml:link rel="alternate" hreflang="nl" href="https://getfitted.nl/blog/cv-aanpassen-per-vacature.html"/></url>
 </urlset>
