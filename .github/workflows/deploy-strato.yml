@@ -1,0 +1,54 @@
+name: Deploy to Strato
+
+# Publishes the website to Strato whenever main changes.
+# Required repository secrets (Settings -> Secrets and variables -> Actions):
+#   STRATO_SFTP_HOST      personalized server name from the Strato customer login
+#                         (Databases & Webspace -> SFTP & SSH), e.g. 50123456.ssh.w1.strato.hosting
+#   STRATO_SFTP_USERNAME  generated username of the SFTP access (su...)
+#   STRATO_SFTP_PASSWORD  password set for that SFTP access
+#   STRATO_REMOTE_DIR     directory on Strato that serves getfitted.nl.
+#                         Use "." when the SFTP access start directory is the web root.
+# The deploy uploads files only; it never deletes files on Strato.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-strato
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the website
+        uses: actions/checkout@v4
+
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Upload to Strato via SFTP
+        env:
+          STRATO_SFTP_HOST: ${{ secrets.STRATO_SFTP_HOST }}
+          STRATO_SFTP_USERNAME: ${{ secrets.STRATO_SFTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.STRATO_SFTP_PASSWORD }}
+          STRATO_REMOTE_DIR: ${{ secrets.STRATO_REMOTE_DIR }}
+        run: |
+          set -euo pipefail
+          for v in STRATO_SFTP_HOST STRATO_SFTP_USERNAME LFTP_PASSWORD; do
+            if [ -z "${!v}" ]; then echo "::error::Secret $v is not set"; exit 1; fi
+          done
+          REMOTE_DIR="${STRATO_REMOTE_DIR:-.}"
+          lftp --env-password -u "$STRATO_SFTP_USERNAME" "sftp://$STRATO_SFTP_HOST:22" -e "
+            set sftp:auto-confirm yes;
+            set net:max-retries 2;
+            set net:timeout 30;
+            mirror -R --verbose --parallel=4 \
+              --exclude-glob .git/ \
+              --exclude-glob .github/ \
+              --exclude-glob README.md \
+              --exclude-glob CNAME \
+              ./ $REMOTE_DIR;
+            bye"
